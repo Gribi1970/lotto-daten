@@ -1,6 +1,18 @@
 {
   "wednesday": [
     {
+      "date": "09.12.2026",
+      "numbers": [
+        1,
+        25,
+        26,
+        32,
+        41,
+        49
+      ],
+      "superNumber": 2
+    },
+    {
       "date": "02.12.2026",
       "numbers": [
         6,
@@ -23,18 +35,6 @@
         43
       ],
       "superNumber": 6
-    },
-    {
-      "date": "18.11.2026",
-      "numbers": [
-        7,
-        8,
-        10,
-        12,
-        13,
-        42
-      ],
-      "superNumber": 3
     }
   ],
   "saturday": [
