@@ -74,5 +74,60 @@
       ],
       "superNumber": 3
     }
-  ]
+  ],
+  "stats": {
+    "updatedAt": "2026-12-26",
+    "wednesday": {
+      "longestOverdue": [
+        9,
+        17,
+        46,
+        40,
+        2,
+        48
+      ],
+      "mostFrequent": [
+        22,
+        25,
+        13,
+        6,
+        43,
+        31
+      ],
+      "leastFrequent": [
+        21,
+        12,
+        35,
+        2,
+        38,
+        1
+      ]
+    },
+    "saturday": {
+      "longestOverdue": [
+        12,
+        3,
+        1,
+        21,
+        2,
+        8
+      ],
+      "mostFrequent": [
+        49,
+        6,
+        32,
+        27,
+        1,
+        26
+      ],
+      "leastFrequent": [
+        13,
+        45,
+        28,
+        34,
+        14,
+        46
+      ]
+    }
+  }
 }
